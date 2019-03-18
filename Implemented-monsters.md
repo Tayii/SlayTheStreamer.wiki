@@ -1,6 +1,6 @@
 # Act 1
 
-Available monsters:
+## Available monsters:
 * **Acid Slime L** (3 moves)
 * **Acid Slime M** (3 moves)
 * **Acid Slime S** (2 moves)
@@ -17,7 +17,7 @@ The Entangle move has 1 turn cooldown, so it can't be spammed.
 * **Spike Slime L** (2 moves)
 * **Spike Slime M** (2 moves)
 
-Available elites:
+## Available elites:
 * **Gremlin Nob** (2 regular moves, 1 unique)
 
 The Enrage move does not stack, so once used in the combat, it won't restore its cooldown.
@@ -28,7 +28,7 @@ The Siphon Soul move has 1 turn cooldown, so it can't be spammed. At the same ti
 
 No cooldown on the Bolt move... yet.
 
-Available bosses:
+## Available bosses:
 * **Hexaghost** (2 regular moves, 1 move with 2 turns cooldown)
 
 This boss' moves become available after the initial x6 strike, and they are available only while the boss has less than 6 fires. The Inflame move has cooldown so it can't be spammed, because with x6 strike it will be painful a lot.
