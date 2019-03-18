@@ -40,16 +40,16 @@ This boss' moves work just like in vanilla. To do the _Slam_ move, the boss need
 This boss' moves are available only when the boss is in Offensive Stance.
 
 ### Unavailable monsters:
-* Gremlin Fat
-* Gremlin Thief
-* Gremlin Warrior
-* Spike Slime S
+* **Gremlin Fat**
+* **Gremlin Thief**
+* **Gremlin Warrior**
+* **Spike Slime S**
 
 The monsters above each has only 1 move, so they will be useless to have control on.
 
-* Cultist
+* **Cultist**
 
 The _Incantation_ move does not stack (actually, it stacks in reverse). Except for it, this monster has only 1 move, and therefore is useless for commands.
-* Gremlin Wizard
+* **Gremlin Wizard**
 
 To make the _Blast_ move, the monster must _Charge_ first, so it is useless for commands.
