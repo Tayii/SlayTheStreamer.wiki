@@ -1,0 +1,1 @@
+Welcome to the SlayTheStreamer 2.0 wiki!
